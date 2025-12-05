@@ -1,1 +1,1 @@
-Welcome to the neptunoplus wiki!
+Welcome to the Binaries wiki!
