@@ -1,7 +1,3 @@
-**neptUNO+ Wiki**
-----------------------------------------------------
-* [NeptUNO+ características](https://github.com/neptunoplus/Binaries/wiki/Neptunoplus)
-
 **FPGA Cores**
 ----------------------------------------------------
 > [Listado de Cores](https://github.com/neptunoplus/Binaries/wiki/Cores-disponibles) en desarrollo
