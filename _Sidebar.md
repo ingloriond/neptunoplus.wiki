@@ -36,7 +36,7 @@
    - [Bubble Bobble](https://github.com/ingloriond/neptunoplus/wiki/Bubble-Bobble)
    - [Burguertime](https://github.com/ingloriond/neptunoplus/wiki/BurgerTime)
    - [Burninrubber](https://github.com/ingloriond/neptunoplus/wiki/Burnin'-Rubber)
-   - [Captain Command](https://github.com/ingloriond/neptunoplus/wiki/Captain-Commando)
+   - [Captain Commando](https://github.com/ingloriond/neptunoplus/wiki/Captain-Commando)
    - Capitol
    - CarrierAirWing
    - Catacomb
