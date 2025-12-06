@@ -31,7 +31,7 @@
    - [Battleroad](https://github.com/ingloriond/neptunoplus/wiki/Battle-Road)
    - Birsiy
    - [BlackHole](https://github.com/ingloriond/neptunoplus/wiki/Black-Hole)
-   - Blacktiguer
+   - [Blacktiguer](https://github.com/ingloriond/neptunoplus/wiki/Black-Tiguer)
    - Bombjack
    - Bubble Bobble
    - Burguertime
