@@ -37,7 +37,7 @@
    - [Burguertime](https://github.com/ingloriond/neptunoplus/wiki/BurgerTime)
    - [Burninrubber](https://github.com/ingloriond/neptunoplus/wiki/Burnin'-Rubber)
    - [Captain Commando](https://github.com/ingloriond/neptunoplus/wiki/Captain-Commando)
-   - Capitol
+   - [Capitol](https://github.com/ingloriond/neptunoplus/wiki/Capitol)
    - CarrierAirWing
    - Catacomb
    - Centipede
