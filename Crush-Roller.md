@@ -72,7 +72,7 @@ Versión original: **Arcade (Kural Electric, 1981)**
 ---
 
 # 📎 Enlaces útiles
-- 🎬 *Longplay de la versión Arcade (Original 1981):* [Crush Roller Arcade Longplay (1981)](https://www.youtube.com/watch?v=P6h6P9v1q_o)
+- 🎬 *Longplay de la versión Arcade (Original 1981):* [Crush Roller Arcade Longplay (1981)](https://www.youtube.com/watch?v=ju3u61UTkaE)
 - 📘 *Ficha de Juego (Arcade Museum):* [Crush Roller - Arcade Museum](https://www.arcade-museum.com/game_detail.php?game_id=7443)
 
 ---
