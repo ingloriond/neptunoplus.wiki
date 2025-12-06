@@ -69,7 +69,7 @@ Debido a su relativa oscuridad, el juego no tuvo lanzamientos comerciales signif
 ---
 
 # 📎 Enlaces útiles  
-- 🎬 *Vídeo de Jugabilidad (Ejemplo):* https://www.youtube.com/watch?v=Ejemplo_De_Gameplay  
+- 🎬 *Vídeo de Jugabilidad (Ejemplo):* https://www.youtube.com/watch?v=ip-NIv8HKcQ  
 - 📘 *Información y Ficha del Juego (MAME / KLOV):* https://www.arcade-museum.com/game_detail.php?game_id=6966  
 
 ---
