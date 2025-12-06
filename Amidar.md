@@ -8,18 +8,3 @@ Amidar es un videojuego arcade lanzado por Konami en 1981. En este juego abstrac
 
 Un mecanismo clave es el botón de salto, que permite al jugador hacer que todos los enemigos salten simultáneamente, facilitando escapar de situaciones peligrosas, aunque solo se permiten tres saltos por nivel. Al completar los rectángulos de las esquinas, el jugador entra en un breve periodo de invencibilidad donde puede perseguir y eliminar a los enemigos para obtener puntos extra. Entre niveles, hay una ronda de bonificación donde un cerdo debe guiarlo a través de una cuadrícula hasta unos plátanos para ganar 5.000 puntos.
 
-Requerimientos:
-
-SALIDA DE VIDEO : VGA, 15KHZ
-
-Teclas:
-
-F1: 1P START
-
-F2: 2P START
-
-F3: INSERT COIN
-
-ESC: RESET
-
-
