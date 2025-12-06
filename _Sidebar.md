@@ -130,7 +130,7 @@
    - [UN Squadron](https://github.com/ingloriond/neptunoplus/wiki/UN-Squadron)
    - [Uniwars](https://github.com/ingloriond/neptunoplus/wiki/Uniwars)
    - [VanVanCar](https://github.com/ingloriond/neptunoplus/wiki/VanVanCar)
-   - [Varth: Operation Thunderstorm](https://github.com/ingloriond/neptunoplus/wiki/Varth:-Operation-Thunderstorm)
+   - [Varth: Operation Thunderstorm](https://github.com/ingloriond/neptunoplus/wiki/Varth-Operation-Thunderstorm)
    - [Victory](https://github.com/ingloriond/neptunoplus/wiki/Victory)
    - [Vulgus](https://github.com/ingloriond/neptunoplus/wiki/Vulgus)
    - [War of the Bugs](http://github.com/ingloriond/neptunoplus/wiki/War-of-the-Bugs)
