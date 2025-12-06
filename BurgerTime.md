@@ -50,16 +50,16 @@ Versión original: **Arcade (Data East, 1982)** *BurgerTime* fue adaptado a nume
 ---
 
 # 🏆 Legado  
-- **Originalidad Temática:** Es aclamado por su tema cómico y singularmente americano, contrastando con la mayoría de los juegos espaciales o de fantasía de la época.
-- **Diseño de Puzzles:** Su jugabilidad combina plataformas y puzzles en un solo escenario, recompensando la planificación sobre el reflejo puro.
+- **Originalidad Temática:** Es aclamado por su tema cómico y singularmente americano.
+- **Diseño de Puzzles:** Su jugabilidad combina plataformas y puzzles, recompensando la planificación sobre el reflejo puro.
 - **Personaje Icónico:** El Chef Peter Pepper se convirtió en uno de los personajes de videojuegos más reconocibles de los años 80.
-- **Saga Continua:** Ha tenido numerosas secuelas y *spin-offs* a lo largo de las décadas, incluyendo *Peter Pepper's Ice Cream Factory* y remakes modernos como *BurgerTime Party!*.
+- **Saga Continua:** Ha tenido numerosas secuelas y *spin-offs* a lo largo de las décadas.
 
 ---
 
 # 📚 Curiosidades  
 - **Nombre Japonés:** Originalmente en Japón se llamó *Hamburger*, pero se cambió a *BurgerTime* para el lanzamiento en Occidente.
-- **Música:** La música del juego es una variación instrumental de la popular canción "Peter and the Wolf" de Prokofiev, que encaja con el nombre del protagonista.
+- **Música:** La música del juego es una variación instrumental de la popular canción "Peter and the Wolf" de Prokofiev.
 - **Pimienta como Única Arma:** La limitación del ataque de pimienta fue un punto de diseño crucial que forzó a los jugadores a priorizar la planificación y el escape sobre el combate directo.
 
 ---
@@ -73,7 +73,7 @@ Versión original: **Arcade (Data East, 1982)** *BurgerTime* fue adaptado a nume
 ---
 
 # 📎 Enlaces útiles  
-- 🎬 *Longplay de la versión Arcade:* [BurgerTime Arcade Longplay](https://www.youtube.com/watch?v=5Q3m4H3s8n0)
+- 🎬 *Longplay de la versión Arcade:* [BurgerTime Arcade Longplay (Data East)](https://www.youtube.com/watch?v=-0CK_3nMhEM)
 - 📘 *Ficha e Historia del Juego (Arcade Museum):* [BurgerTime - Arcade Museum](https://www.arcade-museum.com/game_detail.php?game_id=7227)
 
 ---
