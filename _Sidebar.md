@@ -53,7 +53,7 @@
    - Donkeykong
    - [Donkey Kong Jr.](https://github.com/ingloriond/neptunoplus/wiki/Donkey-Kong-Jr.)
    - [Double Dragon](https://github.com/ingloriond/neptunoplus/wiki/Double-Dragon)
-   - Doubledragon2
+   - [Double Dragon 2: The Revenge](https://github.com/ingloriond/neptunoplus/wiki/Double-Dragon-2:-The-Revenge)
    - Dreamshopper
    - Dynastywars
    - Eeekk
