@@ -44,7 +44,7 @@
    - [Chewing Gum](https://github.com/ingloriond/neptunoplus/wiki/Chewing-Gum)
    - [Commando](https://github.com/ingloriond/neptunoplus/wiki/Commando)
    - [CrazyClimber](https://github.com/ingloriond/neptunoplus/wiki/Crazy-Climber)
-   - Crazykong
+   - [Crazy Kong](https://github.com/ingloriond/neptunoplus/wiki/Crazy-Kong)
    - Crush2
    - CrushRoller
    - Devilfish
