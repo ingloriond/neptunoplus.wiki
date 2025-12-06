@@ -47,7 +47,7 @@
    - [Crazy Kong](https://github.com/ingloriond/neptunoplus/wiki/Crazy-Kong)
    - [Crush Roller](https://github.com/ingloriond/neptunoplus/wiki/Crush-Roller)
    - [Crush Roller II](https://github.com/ingloriond/neptunoplus/wiki/Crush-Roller-II-(Crush-2))
-   - Devilfish
+   - [Devil Fish](https://github.com/ingloriond/neptunoplus/wiki/Devil-Fish)
    - Digdug
    - Digdug2
    - Donkeykong
