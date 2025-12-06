@@ -43,7 +43,7 @@
    - [Centipede](https://github.com/ingloriond/neptunoplus/wiki/Centipede)
    - [Chewing Gum](https://github.com/ingloriond/neptunoplus/wiki/Chewing-Gum)
    - [Commando](https://github.com/ingloriond/neptunoplus/wiki/Commando)
-   - CrazyClimber
+   - [CrazyClimber](https://github.com/ingloriond/neptunoplus/wiki/Crazy-Climber)
    - Crazykong
    - Crush2
    - CrushRoller
