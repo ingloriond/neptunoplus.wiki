@@ -8,22 +8,3 @@
 
 El juego destaca por sus intensos colores, música dinámica y mecánicas únicas de transición dimensional, como ser tragado por un gusano gigante o transportado a campos con ojos gigantes. Aunque no presenta gráficos en 4D reales, el nombre hace referencia a los viajes entre dimensiones. Soporta un jugador o dos en modo alternado, y es reconocido por su dificultad elevada, especialmente en las "dimensiones de penalización".
 
-Característica del core:
-
-Memoria: 32 Mb
-
-Video: 31 khz, 15khz
-
-Sonido: I2S y DeltaSigma
-
-Teclas:
-
-F1  :    INSERT COIN
-
-F2  :    INSERT COIN
-
-F3  :    INSERT COIN
-
-F12: OSD
-
-ESC :    Reset
