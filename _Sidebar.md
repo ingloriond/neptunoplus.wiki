@@ -22,5 +22,5 @@
    - [4D Warriors](https://github.com/ingloriond/neptunoplus/wiki/4DWarriors)
    - [1941: Counter Attack](https://github.com/ingloriond/neptunoplus/wiki/1941)
    - [1942](https://github.com/ingloriond/neptunoplus/wiki/1942)
-
+   - [1943 The Battle of Midway](https://github.com/ingloriond/neptunoplus/wiki/1943-The-battle-of-Midway)
 
