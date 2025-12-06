@@ -50,5 +50,5 @@ Versión original: **Arcade (Konami, 1981)**
 ---
 
 # 📎 Enlaces útiles
-- 🎬 *Gameplay de la versión Arcade (1981):* Amidar Arcade Gameplay (1981)](https://www.youtube.com/watch?v=EjSq_GzD1T0)
+- 🎬 *Gameplay de la versión Arcade (1981):* [Amidar Arcade Gameplay (1981)](https://www.youtube.com/watch?v=EjSq_GzD1T0)
 - 📘 *Ficha de Juego (Arcade Museum):* [Amidar - Arcade Museum](https://www.arcade-museum.com/game_detail.php?game_id=9040)
