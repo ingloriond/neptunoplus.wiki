@@ -24,7 +24,7 @@
    - [1942](https://github.com/ingloriond/neptunoplus/wiki/1942)
    - [1943 The Battle of Midway](https://github.com/ingloriond/neptunoplus/wiki/1943-The-battle-of-Midway)
    - Alibaba
-   - Amidar
+   - [Amidar](https://github.com/ingloriond/neptunoplus/wiki/Amidar)
    - Armored Car
    - Asteroids
    - Azurian
