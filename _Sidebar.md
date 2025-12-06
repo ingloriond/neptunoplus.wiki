@@ -49,7 +49,7 @@
    - [Crush Roller II](https://github.com/ingloriond/neptunoplus/wiki/Crush-Roller-II-(Crush-2))
    - [Devil Fish](https://github.com/ingloriond/neptunoplus/wiki/Devil-Fish)
    - [Dig Dug](https://github.com/ingloriond/neptunoplus/wiki/Dig-Dug)
-   - [Dig Dug 2]()
+   - [Dig Dug 2](https://github.com/ingloriond/neptunoplus/wiki/Dig-Dug-2)
    - Donkeykong
    - Donkeykongjr
    - Doubledragon
