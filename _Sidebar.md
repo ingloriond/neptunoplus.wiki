@@ -53,7 +53,7 @@
    - [Donkey kong](https://github.com/ingloriond/neptunoplus/wiki/Donkey-Kong)
    - [Donkey Kong Jr.](https://github.com/ingloriond/neptunoplus/wiki/Donkey-Kong-Jr.)
    - [Double Dragon](https://github.com/ingloriond/neptunoplus/wiki/Double-Dragon)
-   - [Double Dragon 2: The Revenge](https://github.com/ingloriond/neptunoplus/wiki/Double-Dragon-2:-The-Revenge)
+   - [Double Dragon 2: The Revenge](https://github.com/ingloriond/neptunoplus/wiki/Double-Dragon-2-The-Revenge)
    - [Dream Shopper](https://github.com/ingloriond/neptunoplus/wiki/Dream-Shopper)
    - [Dynasty Wars (天地を喰らう)](https://github.com/ingloriond/neptunoplus/wiki/Dynasty-Wars-(%E5%A4%A9%E5%9C%B0%E3%82%92%E5%96%B0%E3%82%89%E3%81%86))
    - [Eek!](https://github.com/ingloriond/neptunoplus/wiki/Eek!)
