@@ -8,6 +8,3 @@ Sinopsis:
 
 El juego incluye power-ups que mejoran el armamento, ataques especiales (como el ciclón o el tsunami), y un sistema de combustible limitado que se recarga con íconos "POW". Ofrece modo cooperativo para dos jugadores y fue portado a varias consolas, como el NES y plataformas modernas a través de colecciones como Capcom Arcade 2nd Stadium.
 
-Requerimientos del core:
-
-Video : 31 Khz y 15 Khz
