@@ -53,5 +53,5 @@ Versión original: **Arcade (Capcom, 1987)**
 ---
 
 # 📎 Enlaces útiles
-- 🎬 *Gameplay de la versión Arcade (1987):* [1943: The Battle of Midway Arcade Gameplay (1987)](https://www.youtube.com/watch?v=Ejemplo_1943_Gameplay)
+- 🎬 *Gameplay de la versión Arcade (1987):* [1943: The Battle of Midway Arcade Gameplay (1987)](https://www.youtube.com/watch?v=FbUN5ITWQQo)
 - 📘 *Ficha de Juego (Arcade Museum):* [1943: The Battle of Midway - Arcade Museum](https://www.arcade-museum.com/game_detail.php?game_id=9036)
