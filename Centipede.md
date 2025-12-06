@@ -81,7 +81,7 @@ Versión original: **Arcade (Atari, 1980)**
 ---
 
 # 📎 Enlaces útiles
-- 🎬 *Longplay de la versión Arcade (1980):* [Centipede Arcade Longplay (1980)](https://www.youtube.com/watch?v=fXvXw6zI3gQ)
+- 🎬 *Longplay de la versión Arcade (1980):* [Centipede Arcade Longplay (1980)](https://www.youtube.com/watch?v=V7XEmf02zEM)
 - 📘 *Ficha de Juego (Arcade Museum):* [Centipede - Arcade Museum](https://www.arcade-museum.com/game_detail.php?game_id=7277)
 
 ---
