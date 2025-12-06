@@ -1,84 +1,80 @@
 <div align="center">
 
-# 💀👑 Ghouls 'n Ghosts  
-### *La secuela directa del clásico (1988)* ![Flyer](https://raw.githubusercontent.com/ingloriond/neptunoplus/main/imgs/ghouls_n_ghosts/flyer.png)
+# 💰🗡️ Ali Baba and 40 Thieves  
+### *El clásico arcade de laberintos de Sega (1982)* ![Flyer](https://raw.githubusercontent.com/ingloriond/neptunoplus/main/imgs/ali_baba/flyer.png)
 
 ---
 
 ## 🎮 Gameplay
-![Gameplay](https://raw.githubusercontent.com/ingloriond/neptunoplus/main/imgs/ghouls_n_ghosts/gameplay.png)
+![Gameplay](https://raw.githubusercontent.com/ingloriond/neptunoplus/main/imgs/ali_baba/gameplay.png)
 
-## 🛡️ Armadura Dorada
-![Armadura Dorada](https://raw.githubusercontent.com/ingloriond/neptunoplus/main/imgs/ghouls_n_ghosts/arthur_gold.png)
+## 🏺 Personajes
+![Ali Baba](https://raw.githubusercontent.com/ingloriond/neptunoplus/main/imgs/ali_baba/ali_baba_char.png)
 
 ---
 
 </div>
 
 ## 📛 Badges Retro
-![Difficulty](https://img.shields.io/badge/Dificultad-BRUTAL-red?style=for-the-badge)
-![Arcade](https://img.shields.io/badge/Arcade-1988-blue?style=for-the-badge)
-![Capcom](https://img.shields.io/badge/CP%20System-Pionero-purple?style=for-the-badge)
+![Difficulty](https://img.shields.io/badge/Dificultad-Desafiante-yellow?style=for-the-badge)
+![Arcade](https://img.shields.io/badge/Arcade-1982-blue?style=for-the-badge)
+![Sega](https://img.shields.io/badge/SEGA-Cl%C3%A1sico-purple?style=for-the-badge)
 
 ---
 
 # 📝 Sinopsis  
-Tres años después de los eventos de *Ghosts 'n Goblins*, el malvado **Lucifer** (Samael en algunas versiones) y sus demonios regresan, raptando nuevamente a la princesa **Prin-Prin** y sembrando el caos en el reino. El valiente caballero **Sir Arthur** debe viajar de nuevo a **Makaimura** (el Reino de los Demonios) para enfrentarse a horrores aún mayores y rescatar a la princesa.
+En *Ali Baba and 40 Thieves*, los jugadores asumen el papel del legendario héroe árabe, **Ali Baba**. Su objetivo principal es defender sus valiosas pertenencias y riquezas del ataque de los cuarenta ladrones que intentan robar su dinero. La acción se desarrolla en un entorno de laberinto.
 
 ---
 
 # 🎮 Jugabilidad  
 ### Mecánicas principales:
-- **Disparo Multi-direccional:** Arthur ahora puede disparar hacia **arriba** y **abajo** mientras salta, un cambio crucial respecto al juego anterior.
-- **Armadura Dorada y Magia:** Al obtener el cofre correcto con su armadura de hierro, Arthur puede conseguir una **Armadura Dorada**. Esta le permite cargar su ataque para desatar poderosos **hechizos de magia**, únicos para cada arma.
-- **Transformaciones Cómicas:** Los cofres ocultos pueden contener la Armadura Dorada o, de manera traicionera, transformar a Arthur en un indefenso **anciano** o un **pato**.
-- **Segunda Vuelta Requerida:** Para enfrentarte al jefe final verdadero (**Lucifer**), debes completar el juego dos veces, siendo la segunda vuelta notablemente más difícil.
+- **Juego de Laberinto:** Similar a *Pac-Man*, el juego se desarrolla en una pantalla fija donde Ali Baba se mueve por túneles.
+- **Defensa y Ataque:** El jugador debe moverse evitando y atacando a los **40 ladrones** que patrullan el mapa.
+- **Arma:** Ali Baba está armado con un puñal o cuchillo, que utiliza para matar a los ladrones al encontrarse con ellos.
+- **Recolección:** El objetivo es recoger el dinero y los elementos dispersos mientras eliminas enemigos.
 
 ---
 
 # 🕹️ Plataformas  
-Versión original: **Arcade (Capcom, CP System, 1988)** También notable en:
+Versión original: **Arcade (Sega, 1982)** También notable en:
 
 | Plataforma | Año | Notas |
 |-----------|-----|-------|
-| Sega Genesis / Mega Drive | 1989 | Port aclamado y muy popular, programado por Yuji Naka. |
-| Commodore 64 | 1989 | Conocido por el sobresaliente trabajo de música de Tim Follin. |
-| Amiga / Atari ST | 1989 | Buenas conversiones para la época. |
-| PC Engine SuperGrafx | 1990 | Una de las versiones más fieles a nivel gráfico al arcade. |
-| Master System | 1991 | Versión con limitaciones gráficas pero sólida jugabilidad. |
+| MSX | 1983 | Una de las primeras adaptaciones a sistemas domésticos. |
+| Vector-06C | (Desconocido) | Un port basado en la versión de MSX. |
+| ZX Spectrum | 1985 | Publicado como clon en Europa. |
 
 ---
 
 # 🏆 Legado  
-- **Pilar del Género:** Es considerado uno de los mejores juegos de plataformas de la época dorada de las arcades.
-- **Definió la Dificultad Justa:** Fue percibido como extremadamente difícil, pero más **justo** y con mejores *checkpoints* que su predecesor.
-- **Precursor de *Super Ghouls 'n Ghosts***: Fue el puente directo hacia la entrada triunfal de la saga en la era de los 16 bits.
+- **Pionero Temático:** Fue uno de los primeros juegos de arcade en utilizar el famoso cuento de *Las mil y una noches*.
+- **Fórmula de Laberinto:** Contribuyó a popularizar la fórmula de los juegos de laberintos con un enfoque directo en la acción.
+- **Título de Sega:** Es un título buscado por coleccionistas de juegos de arcade de principios de los 80.
 
 ---
 
 # 📚 Curiosidades  
-- **Título Japonés:** El título original, *Dai Makaimura* (大魔界村), se traduce literalmente como "Gran Pueblo del Reino de los Demonios".
-- **Diseñador Famoso:** El port de Mega Drive/Genesis fue programado por **Yuji Naka**, co-creador de **Sonic the Hedgehog**.
+- **Diferentes Juegos:** Hay varios juegos con el título "Ali Baba" de la época, pero el arcade de Sega de 1982 es el de acción pura.
+- **Port Soviético:** La versión para la computadora soviética Vector-06C demuestra el alcance global del juego.
 
 ---
 
 # 🎥 GIFs (Opcionales)
 
-**Magic Attack** ![GIF](https://raw.githubusercontent.com/ingloriond/neptunoplus/main/imgs/ghouls_n_ghosts/magic_attack.gif)
-
-**La Transformación** ![GIF](https://raw.githubusercontent.com/ingloriond/neptunoplus/main/imgs/ghouls_n_ghosts/old_man.gif)
+**Gameplay Clásico** ![GIF Gameplay](https://raw.githubusercontent.com/ingloriond/neptunoplus/main/imgs/ali_baba/running_gif.gif)
 
 ---
 
 # 📎 Enlaces útiles  
-- 🎬 *Longplay de la versión Arcade:* https://www.youtube.com/watch?v=odPJN_lZJgY  
-- 📘 *Historia y Guía Completa:* https://es.wikipedia.org/wiki/Ghouls_%27n_Ghosts  
+- 🎬 *Longplay de la versión Arcade:* https://www.youtube.com/watch?v=yYyT1z2A87o  
+- 📘 *Historia y Detalles del Juego (Wikipedia):* https://en.wikipedia.org/wiki/Ali_Baba_and_40_Thieves_(video_game)  
 
 ---
 
 <div align="center">
 
-## 👑 Gracias por visitar el README  
-### *“Go to the next stage and wait for the enemy.”*
+## 🧞 Gracias por visitar el README  
+### *“Open Sesame!”* (¡Ábrete Sésamo!)
 
 </div>
