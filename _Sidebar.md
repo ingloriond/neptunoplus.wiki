@@ -14,7 +14,7 @@
 > * [Creación de una SD desde cero](https://github.com/neptunoplus/Binaries/wiki/Creacion-SD)
 > * [Configuración Mist.ini](https://github.com/neptunoplus/Binaries/wiki/Mist.ini)  (en desarrollo)
 * 🖥️ Ordenadores
-> * [Mega65](https://github.com/neptunoplus/Binaries/wiki/Mega65)
+   * [Mega65](https://github.com/neptunoplus/Binaries/wiki/Mega65)
 
 🕹️Información Juegos
 -----------------------------------------------------
