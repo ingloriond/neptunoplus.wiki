@@ -1,16 +1,16 @@
 <div align="center">
 
 # 💀👑 Ghouls 'n Ghosts  
-### *La secuela directa del clásico (1988)* ![Flyer]({COLOQUE_URL_AQUÍ}/Flyer_o_Arte_Principal.png) 
- 
+### *La secuela directa del clásico (1988)* ![Flyer](https://raw.githubusercontent.com/ingloriond/neptunoplus/main/imgs/ghouls_n_ghosts/flyer.png)
+
 ---
 
 ## 🎮 Gameplay
-![Gameplay]({COLOQUE_URL_AQUÍ}/Captura_de_Gameplay.png)
- 
+![Gameplay](https://raw.githubusercontent.com/ingloriond/neptunoplus/main/imgs/ghouls_n_ghosts/gameplay.png)
+
 ## 🛡️ Armadura Dorada
-![Armadura Dorada]({COLOQUE_URL_AQUÍ}/Arthur_Armadura_Dorada.png)
- 
+![Armadura Dorada](https://raw.githubusercontent.com/ingloriond/neptunoplus/main/imgs/ghouls_n_ghosts/arthur_gold.png)
+
 ---
 
 </div>
@@ -28,12 +28,11 @@ Tres años después de los eventos de *Ghosts 'n Goblins*, el malvado **Lucifer*
 ---
 
 # 🎮 Jugabilidad  
-### Nuevas mecánicas introducidas:
+### Mecánicas principales:
 - **Disparo Multi-direccional:** Arthur ahora puede disparar hacia **arriba** y **abajo** mientras salta, un cambio crucial respecto al juego anterior.
-- **Armadura Dorada y Magia:** Al obtener el cofre correcto con su armadura de hierro, Arthur puede conseguir una **Armadura Dorada**. Esta le permite cargar su ataque para desatar poderosos **hechizos de magia**, únicos para cada arma (por ejemplo, la Daga lanza un doble de Arthur, el Hacha lanza tornados).
-- **Más Armas:** Se añadieron nuevas armas, incluyendo la **Espada** (Daga/Puñal), la **Bola de Fuego** (Antorcha) y el **Disco Volador con Púas**.
-- **Segunda Vuelta Requerida:** Al igual que su predecesor, para enfrentarte al jefe final verdadero (**Lucifer**), debes completar el juego dos veces, siendo la segunda vuelta notablemente más difícil.
+- **Armadura Dorada y Magia:** Al obtener el cofre correcto con su armadura de hierro, Arthur puede conseguir una **Armadura Dorada**. Esta le permite cargar su ataque para desatar poderosos **hechizos de magia**, únicos para cada arma.
 - **Transformaciones Cómicas:** Los cofres ocultos pueden contener la Armadura Dorada o, de manera traicionera, transformar a Arthur en un indefenso **anciano** o un **pato**.
+- **Segunda Vuelta Requerida:** Para enfrentarte al jefe final verdadero (**Lucifer**), debes completar el juego dos veces, siendo la segunda vuelta notablemente más difícil.
 
 ---
 
@@ -48,36 +47,32 @@ Versión original: **Arcade (Capcom, CP System, 1988)** También notable en:
 | PC Engine SuperGrafx | 1990 | Una de las versiones más fieles a nivel gráfico al arcade. |
 | Master System | 1991 | Versión con limitaciones gráficas pero sólida jugabilidad. |
 
-Además, incluido en varias colecciones de Capcom Classics para consolas modernas.
-
 ---
 
 # 🏆 Legado  
 - **Pilar del Género:** Es considerado uno de los mejores juegos de plataformas de la época dorada de las arcades.
-- **Influencia Visual:** Su diseño de niveles y arte gótico-demoníaco sirvió como base para toda la saga y muchos otros juegos de acción-plataformas de la era de 16-bits.
-- **Definió la Dificultad Justa:** A diferencia del primer juego, *Ghouls 'n Ghosts* fue percibido como extremadamente difícil, pero más **justo** y con mejores *checkpoints* (puntos de guardado).
-- **Precursor de *Super Ghouls 'n Ghosts***: Fue el puente directo hacia la entrada triunfal de la saga en la era de los 16 bits con el juego de Super Nintendo.
+- **Definió la Dificultad Justa:** Fue percibido como extremadamente difícil, pero más **justo** y con mejores *checkpoints* que su predecesor.
+- **Precursor de *Super Ghouls 'n Ghosts***: Fue el puente directo hacia la entrada triunfal de la saga en la era de los 16 bits.
 
 ---
 
 # 📚 Curiosidades  
-- **Título Japonés:** El título original, *Dai Makaimura* (大魔界村), se traduce literalmente como "Gran Pueblo del Reino de los Demonios", haciendo hincapié en que es más grande que el original.
-- **El 'Súper' Final:** Al llegar al final de la segunda vuelta, si no tienes el arma requerida (el *Psycho Cannon*), el juego te dice que el arma es un hechizo y te obliga a repetir la etapa final, añadiendo un castigo extra.
-- **Diseñador Famoso:** El port de Mega Drive/Genesis fue programado por **Yuji Naka**, quien más tarde se convertiría en el programador principal y co-creador de **Sonic the Hedgehog**.
+- **Título Japonés:** El título original, *Dai Makaimura* (大魔界村), se traduce literalmente como "Gran Pueblo del Reino de los Demonios".
+- **Diseñador Famoso:** El port de Mega Drive/Genesis fue programado por **Yuji Naka**, co-creador de **Sonic the Hedgehog**.
 
 ---
 
-# 🎥 Enlaces y Clips
+# 🎥 GIFs (Opcionales)
 
-**Longplay Arcade** [Arcade Longplay [475] Ghouls 'n Ghosts](https://www.youtube.com/watch?v=odPJN_lZJgY)
+**Magic Attack** ![GIF](https://raw.githubusercontent.com/ingloriond/neptunoplus/main/imgs/ghouls_n_ghosts/magic_attack.gif)
 
-**Gameplay Clásico** ![GIF Gameplay]({COLOQUE_URL_AQUÍ}/GIF_Arthur_disparando_arriba.gif)
- 
+**La Transformación** ![GIF](https://raw.githubusercontent.com/ingloriond/neptunoplus/main/imgs/ghouls_n_ghosts/old_man.gif)
+
 ---
 
 # 📎 Enlaces útiles  
-- 🎬 *Longplay de la versión Arcade:* `https://www.youtube.com/watch?v=odPJN_lZJgY`
-- 📘 *Historia y Guía Completa (Wikipedia):* `https://es.wikipedia.org/wiki/Ghouls_%27n_Ghosts`
+- 🎬 *Longplay de la versión Arcade:* https://www.youtube.com/watch?v=odPJN_lZJgY  
+- 📘 *Historia y Guía Completa:* https://es.wikipedia.org/wiki/Ghouls_%27n_Ghosts  
 
 ---
 
