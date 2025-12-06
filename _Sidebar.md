@@ -76,7 +76,7 @@
    - [Magic Sword - Heroic Fantasy](https://github.com/ingloriond/neptunoplus/wiki/Magic-Sword-%E2%80%90-Heroic-Fantasy)
    - [Maniac Miner]()
    - [Mappy](https://github.com/ingloriond/neptunoplus/wiki/Mappy)
-   - [Mega Man: The Power Battle](https://github.com/ingloriond/neptunoplus/wiki/Mega-Man:-The-Power-Battle)
+   - [Mega Man: The Power Battle](https://github.com/ingloriond/neptunoplus/wiki/Mega-Man-The-Power-Battle)
    - [Mega Twins (Chiki Chiki Boys)](https://github.com/ingloriond/neptunoplus/wiki/Mega-Twins-(Chiki-Chiki-Boys))
    - [Mercs](https://github.com/ingloriond/neptunoplus/wiki/MERCS)
    - [Moon Cresta](https://github.com/ingloriond/neptunoplus/wiki/Moon-Cresta)
