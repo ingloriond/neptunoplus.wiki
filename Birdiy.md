@@ -61,7 +61,7 @@ Versión original: **Arcade (Mama Top, 1983)**
 ---
 
 # 📎 Enlaces útiles
-- 🎬 *Gameplay de la versión Arcade (1983):* [Birdiy Arcade Gameplay (1983)](https://www.youtube.com/watch?v=Ejemplo_Birdiy)
+- 🎬 *Gameplay de la versión Arcade (1983):* [Birdiy Arcade Gameplay (1983)](https://www.youtube.com/watch?v=pRZsUb42iY4)
 - 📘 *Ficha de Juego (Arcade Database):* [Birdiy - Arcade Database](http://adb.arcadeitalia.net/dettaglio_mame.php?game_name=birdiy)
 
 ---
