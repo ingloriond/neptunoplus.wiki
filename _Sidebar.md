@@ -30,7 +30,7 @@
    - [Azurian](https://github.com/ingloriond/neptunoplus/wiki/Azurian)
    - [Battleroad](https://github.com/ingloriond/neptunoplus/wiki/Battle-Road)
    - Birsiy
-   - BlackHole
+   - [BlackHole](https://github.com/ingloriond/neptunoplus/wiki/Black-Hole)
    - Blacktiguer
    - Bombjack
    - Bubble Bobble
