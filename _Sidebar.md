@@ -38,7 +38,7 @@
    - [Burninrubber](https://github.com/ingloriond/neptunoplus/wiki/Burnin'-Rubber)
    - [Captain Commando](https://github.com/ingloriond/neptunoplus/wiki/Captain-Commando)
    - [Capitol](https://github.com/ingloriond/neptunoplus/wiki/Capitol)
-   - CarrierAirWing
+   - [Carrier Air Wing](https://github.com/ingloriond/neptunoplus/wiki/Carrier-Air-Wing)
    - Catacomb
    - Centipede
    - Chewinggum
