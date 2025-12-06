@@ -50,7 +50,7 @@
    - [Devil Fish](https://github.com/ingloriond/neptunoplus/wiki/Devil-Fish)
    - [Dig Dug](https://github.com/ingloriond/neptunoplus/wiki/Dig-Dug)
    - [Dig Dug 2](https://github.com/ingloriond/neptunoplus/wiki/Dig-Dug-2)
-   - [Donkey kong]()
+   - [Donkey kong](Donkey Kong)
    - [Donkey Kong Jr.](https://github.com/ingloriond/neptunoplus/wiki/Donkey-Kong-Jr.)
    - [Double Dragon](https://github.com/ingloriond/neptunoplus/wiki/Double-Dragon)
    - [Double Dragon 2: The Revenge](https://github.com/ingloriond/neptunoplus/wiki/Double-Dragon-2:-The-Revenge)
