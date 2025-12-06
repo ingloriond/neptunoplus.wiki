@@ -33,7 +33,7 @@
    - [Black Hole](https://github.com/ingloriond/neptunoplus/wiki/Black-Hole)
    - [Black Tiguer](https://github.com/ingloriond/neptunoplus/wiki/Black-Tiguer)
    - [Bomb Jack ](https://github.com/ingloriond/neptunoplus/wiki/Bomb-Jack)
-   - Bubble Bobble
+   - [Bubble Bobble](https://github.com/ingloriond/neptunoplus/wiki/Bubble-Bobble)
    - Burguertime
    - Burninrubber
    - Capitancommando
