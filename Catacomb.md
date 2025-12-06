@@ -73,7 +73,7 @@ Debido a su naturaleza algo más oscura y a la popularidad de otros juegos de la
 ---
 
 # 📎 Enlaces útiles
-- 🎬 *Longplay de la versión Arcade (1980):* [Catacomb Arcade Longplay (1980)](https://www.youtube.com/watch?v=hG3J4c0Q8k8)
+- 🎬 *Longplay de la versión Arcade (1980):* [Catacomb Arcade Longplay (1980)](https://www.youtube.com/watch?v=fFWNsVSwlyw)
 - 📘 *Ficha de Juego (Arcade Museum):* [Catacomb - Arcade Museum](https://www.arcade-museum.com/game_detail.php?game_id=7274)
 
 ---
