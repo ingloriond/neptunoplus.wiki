@@ -104,7 +104,7 @@
    - [Pokonyan! Balloon](https://github.com/ingloriond/neptunoplus/wiki/Pokonyan!-Balloon)
    - [Ponpoko](https://github.com/ingloriond/neptunoplus/wiki/Ponpoko)
    - [Popeye](https://github.com/ingloriond/neptunoplus/wiki/Popeye)
-   - [Quiz and Dragons: Capcom Quiz Game](https://github.com/ingloriond/neptunoplus/wiki/Quiz-and-Dragons:-Capcom-Quiz-Game)
+   - [Quiz and Dragons - Capcom Quiz Game](https://github.com/ingloriond/neptunoplus/wiki/Quiz-and-Dragons-Capcom-Quiz-Game)
    - [Scramble](https://github.com/ingloriond/neptunoplus/wiki/Scramble)
    - [Street Fighter Alpha: Warriors' Dreams / Zero](https://github.com/ingloriond/neptunoplus/wiki/Street-Fighter-Alpha:-Warriors'-Dreams---Zero)
    - [Street Fighter II': Champion Edition](https://github.com/ingloriond/neptunoplus/wiki/Street-Fighter-II':-Champion-Edition)
