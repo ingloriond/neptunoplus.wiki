@@ -72,7 +72,7 @@ Versión original: **Arcade (Taito, 1983)**
 ---
 
 # 📎 Enlaces útiles
-- 🎬 *Longplay de la versión Arcade (1983):* [Chewing Gum Arcade Longplay (Taito 1983)](https://www.youtube.com/watch?v=m7Q05R0D2vQ)
+- 🎬 *Longplay de la versión Arcade (1983):* [Chewing Gum Arcade Longplay (Taito 1983)](https://www.youtube.com/watch?v=qdpTcjOch_k)
 - 📘 *Ficha de Juego (Arcade Museum):* [Chewing Gum - Arcade Museum](https://www.arcade-museum.com/game_detail.php?game_id=7343)
 
 ---
