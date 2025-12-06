@@ -81,29 +81,29 @@
    - [Mercs](https://github.com/ingloriond/neptunoplus/wiki/MERCS)
    - [Moon Cresta](https://github.com/ingloriond/neptunoplus/wiki/Moon-Cresta)
    - [Moon Patrol](https://github.com/ingloriond/neptunoplus/wiki/Moon-Patrol)
-   - Moonwar
-   - Motos
-   - Mrdonightmare
-   - Mrgoemon
-   - MrTNT
-   - MSpacman
-   - Nemo
-   - Newrallyx
-   - Ninjakun
-   - Obitron
-   - Omega
-   - Pacman
-   - Pacmanclub
-   - Pacmanplus
-   - Pang3
-   - Pengo
-   - Phoenix
-   - Pisces
-   - PleiadsCapitol
-   - Pnickies
-   - Pokonyan_Balloon
-   - Ponpoko
-   - Popeye
+   - [Moon War](https://github.com/ingloriond/neptunoplus/wiki/Moon-War)
+   - [Motos](https://github.com/ingloriond/neptunoplus/wiki/Motos)
+   - [Mr. Do!'s Nightmare](https://github.com/ingloriond/neptunoplus/wiki/Mr.-Do!'s-Nightmare)
+   - [Kiki KaiKai (Mr. Goemon)](https://github.com/ingloriond/neptunoplus/wiki/Kiki-KaiKai-(Mr.-Goemon))
+   - [Mr. T.N.T.](https://github.com/ingloriond/neptunoplus/wiki/Mr.-T.N.T.)
+   - [Ms. Pac-Man](https://github.com/ingloriond/neptunoplus/wiki/Ms.-Pac%E2%80%90Man)
+   - [Nemo](https://github.com/ingloriond/neptunoplus/wiki/Nemo)
+   - [New Rally-X](https://github.com/ingloriond/neptunoplus/wiki/New-Rally%E2%80%90X)
+   - [Ninja-kun (Ninja Kid)](https://github.com/ingloriond/neptunoplus/wiki/Ninja%E2%80%90kun-(Ninja-Kid))
+   - [Obitron](https://github.com/ingloriond/neptunoplus/wiki/Orbitron)
+   - [Omega](https://github.com/ingloriond/neptunoplus/wiki/Omega)
+   - [Pac-Man](https://github.com/ingloriond/neptunoplus/wiki/Pac%E2%80%90Man)
+   - [Pac-Man Club](https://github.com/ingloriond/neptunoplus/wiki/Pacman-Club---Club-Lambada-(Argentina))
+   - [Pac-Man Plus](https://github.com/ingloriond/neptunoplus/wiki/Pac%E2%80%90Man-Plus)
+   - [Pang! 3](https://github.com/ingloriond/neptunoplus/wiki/Pang!-3)
+   - [Pengo](https://github.com/ingloriond/neptunoplus/wiki/Pengo)
+   - [Phoenix](https://github.com/ingloriond/neptunoplus/wiki/Phoenix)
+   - [Pisces](https://github.com/ingloriond/neptunoplus/wiki/Pisces)
+   - [Pleiads (Capitol)](https://github.com/ingloriond/neptunoplus/wiki/Pleiads-(Capitol))
+   - [Pnickies](http://github.com/ingloriond/neptunoplus/wiki/Pnickies)
+   - [Pokonyan! Balloon](https://github.com/ingloriond/neptunoplus/wiki/Pokonyan!-Balloon)
+   - [Ponpoko](https://github.com/ingloriond/neptunoplus/wiki/Ponpoko)
+   - [Popeye](https://github.com/ingloriond/neptunoplus/wiki/Popeye)
    - Quizanddragons
    - scramble
    - SF_Alpha_Warriors_Dreams
