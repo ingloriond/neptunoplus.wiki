@@ -73,7 +73,7 @@ Aunque no es uno de los títulos más portados de Irem, tuvo algunas apariciones
 ---
 
 # 📎 Enlaces útiles  
-- 🎬 *Longplay de la versión Arcade:* https://www.youtube.com/watch?v=Ejemplo_De_Gameplay_BattleRoad  
+- 🎬 *Longplay de la versión Arcade:* https://www.youtube.com/watch?v=wfYP7h6SQNA  
 - 📘 *Ficha de Juego (Arcade Museum):* https://www.arcade-museum.com/game_detail.php?game_id=7082  
 
 ---
