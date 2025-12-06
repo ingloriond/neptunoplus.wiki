@@ -41,7 +41,7 @@
    - [Carrier Air Wing](https://github.com/ingloriond/neptunoplus/wiki/Carrier-Air-Wing)
    - [Catacomb](https://github.com/ingloriond/neptunoplus/wiki/Catacomb)
    - [Centipede](https://github.com/ingloriond/neptunoplus/wiki/Centipede)
-   - Chewinggum
+   - [Chewing Gum](https://github.com/ingloriond/neptunoplus/wiki/Chewing-Gum)
    - Commando
    - CrazyClimber
    - Crazykong
