@@ -32,7 +32,7 @@
    - Birsiy
    - [Black Hole](https://github.com/ingloriond/neptunoplus/wiki/Black-Hole)
    - [Black Tiguer](https://github.com/ingloriond/neptunoplus/wiki/Black-Tiguer)
-   - [Bomb Jack ]()
+   - [Bomb Jack ](https://github.com/ingloriond/neptunoplus/wiki/Bomb-Jack)
    - Bubble Bobble
    - Burguertime
    - Burninrubber
