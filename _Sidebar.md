@@ -42,7 +42,7 @@
    - [Catacomb](https://github.com/ingloriond/neptunoplus/wiki/Catacomb)
    - [Centipede](https://github.com/ingloriond/neptunoplus/wiki/Centipede)
    - [Chewing Gum](https://github.com/ingloriond/neptunoplus/wiki/Chewing-Gum)
-   - Commando
+   - [Commando](https://github.com/ingloriond/neptunoplus/wiki/Commando)
    - CrazyClimber
    - Crazykong
    - Crush2
