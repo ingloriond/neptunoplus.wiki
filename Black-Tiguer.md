@@ -75,7 +75,7 @@ Además, está disponible en varias colecciones de Capcom para consolas modernas
 ---
 
 # 📎 Enlaces útiles  
-- 🎬 *Longplay de la versión Arcade:* [Black Tiger Arcade Gameplay](https://www.youtube.com/watch?v=S2iUfE8lVd0)
+- 🎬 *Longplay de la versión Arcade:* [Black Tiger Arcade Gameplay](https://www.youtube.com/watch?v=Is3DWj2IXrc)
 - 📘 *Historia y Ficha (StrategyWiki):* [Black Tiger StrategyWiki](https://strategywiki.org/wiki/Black_Tiger)
 
 ---
