@@ -107,7 +107,6 @@
    - [Quiz and Dragons: Capcom Quiz Game](https://github.com/ingloriond/neptunoplus/wiki/Quiz-and-Dragons:-Capcom-Quiz-Game)
    - [Scramble](https://github.com/ingloriond/neptunoplus/wiki/Scramble)
    - [Street Fighter Alpha: Warriors' Dreams / Zero](https://github.com/ingloriond/neptunoplus/wiki/Street-Fighter-Alpha:-Warriors'-Dreams---Zero)
-   - SF_Zero
    - [Street Fighter II': Champion Edition](https://github.com/ingloriond/neptunoplus/wiki/Street-Fighter-II':-Champion-Edition)
    - [Street Fighter II Turbo: Hyper Fighting](https://github.com/ingloriond/neptunoplus/wiki/Street-Fighter-II-Turbo:-Hyper-Fighting)
    - [Street Fighter II: The World Warrior](https://github.com/ingloriond/neptunoplus/wiki/Street-Fighter-II:-The-World-Warrior)
