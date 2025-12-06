@@ -58,13 +58,13 @@
    - [Dynasty Wars (天地を喰らう)](https://github.com/ingloriond/neptunoplus/wiki/Dynasty-Wars-(%E5%A4%A9%E5%9C%B0%E3%82%92%E5%96%B0%E3%82%89%E3%81%86))
    - [Eek!](https://github.com/ingloriond/neptunoplus/wiki/Eek!)
    - [Eggor](https://github.com/ingloriond/neptunoplus/wiki/Eggor)
-   - Eyes
-   - F1dream
-   - FinalFight
-   - ForgottenWorlds
-   - Frogger
-   - Galaga
-   - Galaxian
+   - [Eyes](http://github.com/ingloriond/neptunoplus/wiki/Eyes)
+   - [F1 Dream](https://github.com/ingloriond/neptunoplus/wiki/F1-Dream)
+   - [Final Fight](https://github.com/ingloriond/neptunoplus/wiki/Final-Fight)
+   - [Forgotten Worlds](https://github.com/ingloriond/neptunoplus/wiki/Forgotten-Worlds-(Lost-Worlds))
+   - [Frogger](https://github.com/ingloriond/neptunoplus/wiki/Frogger)
+   - [Galaga](https://github.com/ingloriond/neptunoplus/wiki/Galaga)
+   - [Galaxian](https://github.com/ingloriond/neptunoplus/wiki/Galaxian)
    - [Ghost'ngoblins](https://github.com/ingloriond/neptunoplus/wiki/Ghost-and-goblins)
    - [Ghouls'nghost](https://github.com/ingloriond/neptunoplus/wiki/Ghost'n'Ghost)
    - Gorkans
