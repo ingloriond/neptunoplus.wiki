@@ -60,7 +60,7 @@ El juego se divide en dos fases principales, que se repiten en ciclo:
 ---
 
 # 📎 Enlaces útiles
-- 🎬 *Longplay de Pleiads (Juego Base):* [Pleiads (Tehkan/Centuri) Arcade Longplay](https://www.youtube.com/results?search_query=Pleiads+arcade+longplay)
+- 🎬 *Longplay de Pleiads (Juego Base):* [Pleiads (Tehkan/Centuri) Arcade Longplay](https://www.youtube.com/watch?v=fMTvxcCcNj8)
 - 📘 *Ficha en KLOV (Menciona Capitol):* [Capitol - Killer List of Videogames](https://www.arcade-museum.com/Videogame/capitol)
 
 ---
