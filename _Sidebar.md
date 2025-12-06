@@ -51,7 +51,7 @@
    - [Dig Dug](https://github.com/ingloriond/neptunoplus/wiki/Dig-Dug)
    - [Dig Dug 2](https://github.com/ingloriond/neptunoplus/wiki/Dig-Dug-2)
    - Donkeykong
-   - Donkeykongjr
+   - [Donkey Kong Jr.](https://github.com/ingloriond/neptunoplus/wiki/Donkey-Kong-Jr.)
    - Doubledragon
    - Doubledragon2
    - Dreamshopper
