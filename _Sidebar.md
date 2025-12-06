@@ -20,6 +20,7 @@
 -----------------------------------------------------
 1. Arcades 
    - [4D Warriors](https://github.com/ingloriond/neptunoplus/wiki/4DWarriors)
+   - [1941: Counter Attack](https://github.com/ingloriond/neptunoplus/wiki/1941)
 
 
 
