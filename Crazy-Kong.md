@@ -73,7 +73,7 @@ Como *bootleg* de la máquina arcade, **Crazy Kong** no tuvo puertos oficiales a
 ---
 
 # 📎 Enlaces útiles
-- 🎬 *Longplay de la versión Bootleg (Falcon 1981):* [Crazy Kong Arcade Longplay)](https://www.youtube.com/watch?v=uWdP7xRYxYs&list=PLfRzbSn0JMCrZZysY5JNZpzZjReYPNgHr)
+- 🎬 *Longplay de la versión Bootleg (Falcon 1981):* [Crazy Kong Arcade Longplay)](https://www.youtube.com/watch?v=bRn-ti2Vnjo)
 - 📘 *Ficha de Juego (Arcade Museum):* [Crazy Kong - Arcade Museum (Bootleg)](https://www.arcade-museum.com/game_detail.php?game_id=7419)
 
 ---
