@@ -45,8 +45,8 @@
    - [Commando](https://github.com/ingloriond/neptunoplus/wiki/Commando)
    - [CrazyClimber](https://github.com/ingloriond/neptunoplus/wiki/Crazy-Climber)
    - [Crazy Kong](https://github.com/ingloriond/neptunoplus/wiki/Crazy-Kong)
+   - [Crush Roller](https://github.com/ingloriond/neptunoplus/wiki/Crush-Roller)
    - [Crush Roller II](https://github.com/ingloriond/neptunoplus/wiki/Crush-Roller-II-(Crush-2))
-   - CrushRoller
    - Devilfish
    - Digdug
    - Digdug2
