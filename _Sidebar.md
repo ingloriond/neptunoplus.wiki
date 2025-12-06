@@ -65,7 +65,7 @@
    - Frogger
    - Galaga
    - Galaxian
-   - Ghost'ngoblins
+   - [Ghost'ngoblins](https://github.com/ingloriond/neptunoplus/wiki/Ghost-and-goblins)
    - Ghouls'nghost
    - Gorkans
    - GreenBeret
