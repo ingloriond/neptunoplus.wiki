@@ -31,9 +31,9 @@ En *Black Hole*, controlas una nave espacial en una misión para recuperar una c
 ### Mecánicas principales:
 - **Shooter Vertical Fijo:** La nave se mueve horizontalmente en la parte inferior y dispara hacia arriba.
 - **Dos Fases de Nivel:**
-    1.  **Campo de Minas:** El jugador debe abrirse camino a través de un campo de **minas de neutrones** destructibles, que bloquean los disparos. Esta zona también está infestada de **agujeros negros** indestructibles que causan la muerte al contacto.
-    2.  **Combate Final:** Una vez superado el campo de minas, el jugador se enfrenta directamente a la nave alienígena ladrona, que está protegida por minas reflectantes que hacen rebotar los disparos del jugador.
-- **Agujeros Negros (Mecánica Clave):** Disparar a un agujero negro lo "abre" temporalmente, permitiendo a la nave pasar a través de su horizonte de sucesos para moverse por el campo de minas, añadiendo un elemento estratégico de *timing* y riesgo.
+    1.  **Campo de Minas:** El jugador debe abrirse camino a través de un campo de **minas de neutrones** destructibles. Esta zona también está infestada de **agujeros negros** indestructibles que causan la muerte al contacto.
+    2.  **Combate Final:** Una vez superado el campo de minas, el jugador se enfrenta directamente a la nave alienígena ladrona.
+- **Agujeros Negros (Mecánica Clave):** Disparar a un agujero negro lo "abre" temporalmente, permitiendo a la nave pasar a través de su horizonte de sucesos para moverse, añadiendo un elemento estratégico de *timing* y riesgo.
 - **Loop:** Una vez destruida la nave alienígena, el juego regresa a la primera fase con obstáculos más rápidos.
 
 ---
@@ -54,7 +54,7 @@ Versión original: **Arcade (Tokyo Denshi Sekkei / Game-A-Tron, 1981)**
 # 🏆 Legado  
 - **Innovación en Obstáculos:** Se distingue de los clones de *Space Invaders* al introducir los agujeros negros como obstáculos dinámicos que deben ser manipulados (*disparados*) para permitir el movimiento del jugador.
 - **Diseño de Dos Partes:** La estructura de nivel dividida en una parte de navegación/supervivencia y una parte de jefe directo era poco común para los *shooters* de pantalla fija de 1981.
-- **Juego de Culto:** Aunque no fue un éxito masivo como *Galaxian*, es valorado por los coleccionistas por su originalidad en la jugabilidad.
+- **Juego de Culto:** Es valorado por los coleccionistas por su originalidad en la jugabilidad.
 
 ---
 
@@ -73,8 +73,8 @@ Versión original: **Arcade (Tokyo Denshi Sekkei / Game-A-Tron, 1981)**
 ---
 
 # 📎 Enlaces útiles  
-- 🎬 *Longplay de la versión Arcade:* `https://www.youtube.com/watch?v=M7BCY9PpM0s`
-- 📘 *Ficha de Juego (MobyGames):* `https://www.mobygames.com/game/204506/black-hole/`
+- 🎬 *Longplay de la versión Arcade:* [Black Hole Arcade Gameplay](https://www.youtube.com/watch?v=M7BCY9PpM0s)
+- 📘 *Ficha de Juego (MobyGames):* [Black Hole - MobyGames](https://www.mobygames.com/game/204506/black-hole/)
 
 ---
 
