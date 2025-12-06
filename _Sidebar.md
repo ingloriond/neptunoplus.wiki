@@ -40,7 +40,7 @@
    - [Capitol](https://github.com/ingloriond/neptunoplus/wiki/Capitol)
    - [Carrier Air Wing](https://github.com/ingloriond/neptunoplus/wiki/Carrier-Air-Wing)
    - [Catacomb](https://github.com/ingloriond/neptunoplus/wiki/Catacomb)
-   - Centipede
+   - [Centipede](https://github.com/ingloriond/neptunoplus/wiki/Centipede)
    - Chewinggum
    - Commando
    - CrazyClimber
