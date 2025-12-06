@@ -66,7 +66,7 @@
    - Galaga
    - Galaxian
    - [Ghost'ngoblins](https://github.com/ingloriond/neptunoplus/wiki/Ghost-and-goblins)
-   - Ghouls'nghost
+   - [Ghouls'nghost](https://github.com/ingloriond/neptunoplus/wiki/Ghost'n'Ghost)
    - Gorkans
    - GreenBeret
    - Gunsmoke
