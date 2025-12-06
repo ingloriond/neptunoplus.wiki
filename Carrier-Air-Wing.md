@@ -78,7 +78,7 @@ Versión original: **Arcade (Capcom CP System - CPS-1, 1990)**
 ---
 
 # 📎 Enlaces útiles
-- 🎬 *Longplay de la versión Arcade (Two-Player):* [Carrier Air Wing Arcade Longplay](https://www.youtube.com/watch?v=F3z7X9K7T7g)
+- 🎬 *Longplay de la versión Arcade (Two-Player):* [Carrier Air Wing Arcade Longplay](https://www.youtube.com/watch?v=PoBVdjpjpsI)
 - 📘 *Ficha e Historia del Juego (Hardcore Gaming 101):* [Carrier Air Wing - HG101](http://www.hardcoregaming101.net/carrier-air-wing/)
 
 ---
