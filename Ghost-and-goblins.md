@@ -6,7 +6,7 @@
 ---
 
 ## 🎮 Gameplay
-![Gameplay](https://raw.githubusercontent.com/ingloriond/neptunoplus/main/imgs/ghosts_n_goblins/gameplay.png)
+![Gameplay](https://raw.githubusercontent.com/ingloriond/neptunoplus/imgs/ghosts_n_goblins/gameplay.png)
 
 ## 🛡️ Sir Arthur
 ![Sir Arthur](https://raw.githubusercontent.com/ingloriond/neptunoplus/main/imgs/ghosts_n_goblins/arthur_sprite.png)
