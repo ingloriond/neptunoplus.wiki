@@ -39,7 +39,7 @@
    - [Captain Commando](https://github.com/ingloriond/neptunoplus/wiki/Captain-Commando)
    - [Capitol](https://github.com/ingloriond/neptunoplus/wiki/Capitol)
    - [Carrier Air Wing](https://github.com/ingloriond/neptunoplus/wiki/Carrier-Air-Wing)
-   - Catacomb
+   - [Catacomb](https://github.com/ingloriond/neptunoplus/wiki/Catacomb)
    - Centipede
    - Chewinggum
    - Commando
