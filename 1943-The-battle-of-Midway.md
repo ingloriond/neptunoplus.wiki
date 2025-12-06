@@ -17,8 +17,11 @@
 
 ## 📛 Badges Retro
 ![Genre](https://img.shields.io/badge/G%C3%A9nero-Vertical%20Shooter%20%7C%20Shmup%20%7C%20Barra%20de%20Salud-red?style=for-the-badge)
+
 ![Arcade](https://img.shields.io/badge/Arcade-1987-blue?style=for-the-badge)
+
 ![Capcom](https://img.shields.io/badge/Desarrollador-Capcom-purple?style=for-the-badge)
+
 ![Innovaci%C3%B3n](https://img.shields.io/badge/Innovaci%C3%B3n-Sistema%20de%20Energ%C3%ADa-yellow?style=for-the-badge)
 
 ---
