@@ -27,7 +27,7 @@
    - [Amidar](https://github.com/ingloriond/neptunoplus/wiki/Amidar)
    - [Armored Car](https://github.com/ingloriond/neptunoplus/wiki/Armored-Car)
    - [Asteroids](https://github.com/ingloriond/neptunoplus/wiki/Asteroids)
-   - Azurian
+   - [Azurian](https://github.com/ingloriond/neptunoplus/wiki/Azurian)
    - Battleroad
    - Birsiy
    - BlackHole
