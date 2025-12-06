@@ -50,5 +50,5 @@ Versión original: **Arcade (Capcom CPS-1 / CPS-2, 1992)**
 ---
 
 # 📎 Enlaces útiles
-- 🎬 *Gameplay de la versión Arcade (1992):* [Varth: Operation Thunderstorm Arcade Gameplay (1992)](https://www.youtube.com/watch?v=Ejemplo_Varth)
+- 🎬 *Gameplay de la versión Arcade (1992):* [Varth: Operation Thunderstorm Arcade Gameplay (1992)](https://www.youtube.com/watch?v=sh2Q3v0Sst4)
 - 📘 *Ficha de Juego (Arcade Museum):* [Varth: Operation Thunderstorm - Arcade Museum](https://www.arcade-museum.com/game_detail.php?game_id=10108)
