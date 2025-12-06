@@ -104,42 +104,40 @@
    - [Pokonyan! Balloon](https://github.com/ingloriond/neptunoplus/wiki/Pokonyan!-Balloon)
    - [Ponpoko](https://github.com/ingloriond/neptunoplus/wiki/Ponpoko)
    - [Popeye](https://github.com/ingloriond/neptunoplus/wiki/Popeye)
-   - Quizanddragons
-   - scramble
-   - SF_Alpha_Warriors_Dreams
+   - [Quiz and Dragons: Capcom Quiz Game](https://github.com/ingloriond/neptunoplus/wiki/Quiz-and-Dragons:-Capcom-Quiz-Game)
+   - [Scramble](https://github.com/ingloriond/neptunoplus/wiki/Scramble)
+   - [Street Fighter Alpha: Warriors' Dreams / Zero](https://github.com/ingloriond/neptunoplus/wiki/Street-Fighter-Alpha:-Warriors'-Dreams---Zero)
    - SF_Zero
-   - SF2_Champion_Edition
-   - SF2_Hyper_Fighting
-   - SF2_The_World_Warrior
-   - SF2_Turbo_Hyper_Fighting
-   - Sonson
-   - Speed_Coin
-   - Strider
-   - Super_Cobra
-   - SuperGlob
-   - TazzMania
-   - Tetris
-   - The End
-   - The King of Dragons
-   - Three Wonders
-   - Time Pilot
-   - Tokio
-   - toratora
-   - TowerofDruaga
-   - TowerofDruaga
-   - TraverseUsa
-   - Triple_Draw_Poker
-   - Tropicalangel
-   - UN_Squadron
-   - Uniwars
-   - VanVanCar
-   - Varth
-   - Victory
-   - Vulgus
-   - War of the Bugs
-   - Warriors of Fate
-   - Willow
-   - Woodpecker
+   - [Street Fighter II': Champion Edition](https://github.com/ingloriond/neptunoplus/wiki/Street-Fighter-II':-Champion-Edition)
+   - [Street Fighter II Turbo: Hyper Fighting](https://github.com/ingloriond/neptunoplus/wiki/Street-Fighter-II-Turbo:-Hyper-Fighting)
+   - [Street Fighter II: The World Warrior](https://github.com/ingloriond/neptunoplus/wiki/Street-Fighter-II:-The-World-Warrior)
+   - [Sonson](https://github.com/ingloriond/neptunoplus/wiki/Sonson)
+   - [Speed_Coin](https://github.com/ingloriond/neptunoplus/wiki/Speed-Coin)
+   - [Strider](https://github.com/ingloriond/neptunoplus/wiki/Strider)
+   - [Super Cobra](https://github.com/ingloriond/neptunoplus/wiki/Super-Cobra)
+   - [SuperGlob](https://github.com/ingloriond/neptunoplus/wiki/SuperGlob)
+   - [TazzMania](https://github.com/ingloriond/neptunoplus/wiki/TazzMania)
+   - [Tetris](https://github.com/ingloriond/neptunoplus/wiki/Tetris)
+   - [The End](https://github.com/ingloriond/neptunoplus/wiki/The-End)
+   - [The King of Dragons](https://github.com/ingloriond/neptunoplus/wiki/The-King-of-Dragons)
+   - [Three Wonders](https://github.com/ingloriond/neptunoplus/wiki/Three-Wonders)
+   - [Time Pilot](https://github.com/ingloriond/neptunoplus/wiki/Time-Pilot)
+   - [Tokio](https://github.com/ingloriond/neptunoplus/wiki/Tokio)
+   - [toratora](https://github.com/ingloriond/neptunoplus/wiki/toratora)
+   - [The Tower of Druaga](https://github.com/ingloriond/neptunoplus/wiki/The-Tower-of-Druaga)
+   - [Traverse Usa](https://github.com/ingloriond/neptunoplus/wiki/Traverse-USA)
+   - [Triple Draw Poker](https://github.com/ingloriond/neptunoplus/wiki/Triple-Draw-Poker)
+   - [Tropical Angel](https://github.com/ingloriond/neptunoplus/wiki/Tropical-Angel)
+   - [UN Squadron](https://github.com/ingloriond/neptunoplus/wiki/UN-Squadron)
+   - [Uniwars](https://github.com/ingloriond/neptunoplus/wiki/Uniwars)
+   - [VanVanCar](https://github.com/ingloriond/neptunoplus/wiki/VanVanCar)
+   - [Varth: Operation Thunderstorm](https://github.com/ingloriond/neptunoplus/wiki/Varth:-Operation-Thunderstorm)
+   - [Victory](https://github.com/ingloriond/neptunoplus/wiki/Victory)
+   - [Vulgus](https://github.com/ingloriond/neptunoplus/wiki/Vulgus)
+   - [War of the Bugs](http://github.com/ingloriond/neptunoplus/wiki/War-of-the-Bugs)
+   - [Warriors of Fate](https://github.com/ingloriond/neptunoplus/wiki/Warriors-of-Fate)
+   - [Willow](https://github.com/ingloriond/neptunoplus/wiki/Willow)
+   - [Woodpecker](https://github.com/ingloriond/neptunoplus/wiki/Woodpecker)
    - 
    - 
    - 
