@@ -53,5 +53,5 @@ Versión original: **Arcade (Coreland / Sega, 1985)**
 ---
 
 # 📎 Enlaces útiles
-- 🎬 *Gameplay de la versión Arcade (1985):* [4D Warriors Arcade Gameplay (1985)](https://www.youtube.com/watch?v=Ejemplo_4DWarriors)
+- 🎬 *Gameplay de la versión Arcade (1985):* [4D Warriors Arcade Gameplay (1985)](https://www.youtube.com/watch?v=Opd--aKlVew)
 - 📘 *Ficha de Juego (Arcade Museum):* [4D Warriors - Arcade Museum](https://www.arcade-museum.com/game_detail.php?game_id=9049)
