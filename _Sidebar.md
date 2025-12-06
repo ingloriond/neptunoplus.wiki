@@ -35,7 +35,7 @@
    - [Bomb Jack ](https://github.com/ingloriond/neptunoplus/wiki/Bomb-Jack)
    - [Bubble Bobble](https://github.com/ingloriond/neptunoplus/wiki/Bubble-Bobble)
    - [Burguertime](https://github.com/ingloriond/neptunoplus/wiki/BurgerTime)
-   - Burninrubber
+   - [Burninrubber](https://github.com/ingloriond/neptunoplus/wiki/Burnin'-Rubber)
    - Capitancommando
    - Capitol
    - CarrierAirWing
