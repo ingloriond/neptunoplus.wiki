@@ -15,3 +15,11 @@
 > * [Configuración Mist.ini](https://github.com/neptunoplus/Binaries/wiki/Mist.ini)  (en desarrollo)
 * 🖥️ Ordenadores
 > * [Mega65](https://github.com/neptunoplus/Binaries/wiki/Mega65)
+
+🕹️Información Juegos
+-----------------------------------------------------
+1. Arcades 
+   - 4d Warriors 
+
+
+
