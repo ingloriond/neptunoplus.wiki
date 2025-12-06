@@ -75,7 +75,7 @@ Además, ha sido incluido en numerosas colecciones y remakes para plataformas mo
 ---
 
 # 📎 Enlaces útiles  
-- 🎬 *Longplay de la versión Arcade:* https://www.youtube.com/watch?v=0W4K1E0R6p4  
+- 🎬 *Longplay de la versión Arcade:* https://www.youtube.com/watch?v=_TKiRvGfw3Q  
 - 📘 *Historia completa y detalles (Wikipedia):* https://es.wikipedia.org/wiki/Asteroids  
 
 ---
