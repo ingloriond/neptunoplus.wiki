@@ -29,7 +29,7 @@
    - [Asteroids](https://github.com/ingloriond/neptunoplus/wiki/Asteroids)
    - [Azurian](https://github.com/ingloriond/neptunoplus/wiki/Azurian)
    - [Battleroad](https://github.com/ingloriond/neptunoplus/wiki/Battle-Road)
-   - Birsiy
+   - [Birdiy](https://github.com/ingloriond/neptunoplus/wiki/Birdiy)
    - [Black Hole](https://github.com/ingloriond/neptunoplus/wiki/Black-Hole)
    - [Black Tiguer](https://github.com/ingloriond/neptunoplus/wiki/Black-Tiguer)
    - [Bomb Jack ](https://github.com/ingloriond/neptunoplus/wiki/Bomb-Jack)
@@ -67,20 +67,20 @@
    - [Galaxian](https://github.com/ingloriond/neptunoplus/wiki/Galaxian)
    - [Ghost'ngoblins](https://github.com/ingloriond/neptunoplus/wiki/Ghost-and-goblins)
    - [Ghouls'nghost](https://github.com/ingloriond/neptunoplus/wiki/Ghost'n'Ghost)
-   - Gorkans
-   - GreenBeret
-   - Gunsmoke
-   - KingBallon
-   - Knightoftheround
-   - Lizardwizzard
-   - MagicSword
-   - ManiacMiner
-   - Mappy
-   - Megaman
-   - Megatwins
-   - Mercs
-   - Mooncreta
-   - Moonpatrol
+   - [Gorkans](https://github.com/ingloriond/neptunoplus/wiki/Gorkans)
+   - [Green Beret](https://github.com/ingloriond/neptunoplus/wiki/Green-Beret-(Rush'n-Attack))
+   - [Gunsmoke](https://github.com/ingloriond/neptunoplus/wiki/Gunsmoke)
+   - [King & Ballon](https://github.com/ingloriond/neptunoplus/wiki/King-&-Balloon)
+   - [Knights of the Round](https://github.com/ingloriond/neptunoplus/wiki/Knights-of-the-Round)
+   - [Lizard wizard](https://github.com/ingloriond/neptunoplus/wiki/Lizard-Wizard)
+   - [Magic Sword - Heroic Fantasy](https://github.com/ingloriond/neptunoplus/wiki/Magic-Sword-%E2%80%90-Heroic-Fantasy)
+   - [Maniac Miner]()
+   - [Mappy](https://github.com/ingloriond/neptunoplus/wiki/Mappy)
+   - [Mega Man: The Power Battle](https://github.com/ingloriond/neptunoplus/wiki/Mega-Man:-The-Power-Battle)
+   - [Mega Twins (Chiki Chiki Boys)](https://github.com/ingloriond/neptunoplus/wiki/Mega-Twins-(Chiki-Chiki-Boys))
+   - [Mercs](https://github.com/ingloriond/neptunoplus/wiki/MERCS)
+   - [Moon Cresta](https://github.com/ingloriond/neptunoplus/wiki/Moon-Cresta)
+   - [Moon Patrol](https://github.com/ingloriond/neptunoplus/wiki/Moon-Patrol)
    - Moonwar
    - Motos
    - Mrdonightmare
