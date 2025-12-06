@@ -23,7 +23,7 @@
    - [1941: Counter Attack](https://github.com/ingloriond/neptunoplus/wiki/1941)
    - [1942](https://github.com/ingloriond/neptunoplus/wiki/1942)
    - [1943 The Battle of Midway](https://github.com/ingloriond/neptunoplus/wiki/1943-The-battle-of-Midway)
-   - Alibaba
+   - [Alibaba](https://github.com/ingloriond/neptunoplus/wiki/Alibaba)
    - [Amidar](https://github.com/ingloriond/neptunoplus/wiki/Amidar)
    - [Armored Car](https://github.com/ingloriond/neptunoplus/wiki/Armored-Car)
    - Asteroids
