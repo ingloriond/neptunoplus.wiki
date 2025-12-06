@@ -19,7 +19,7 @@
 🕹️Información Juegos
 -----------------------------------------------------
 1. Arcades 
-   - 4d Warriors 
+   - [4D Warriors](https://github.com/ingloriond/neptunoplus/wiki/4DWarriors)
 
 
 
