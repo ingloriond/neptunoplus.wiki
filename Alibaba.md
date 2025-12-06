@@ -67,7 +67,7 @@ Versión original: **Arcade (Sega, 1982)** También notable en:
 ---
 
 # 📎 Enlaces útiles  
-- 🎬 *Longplay de la versión Arcade:* https://www.youtube.com/watch?v=yYyT1z2A87o  
+- 🎬 *Longplay de la versión Arcade:* https://www.youtube.com/watch?v=4GJlHQyJPs8  
 - 📘 *Historia y Detalles del Juego (Wikipedia):* https://en.wikipedia.org/wiki/Ali_Baba_and_40_Thieves_(video_game)  
 
 ---
