@@ -82,7 +82,7 @@ Versión original: **Arcade (Nichibutsu / Taito en EE. UU., 1980)**
 ---
 
 # 📎 Enlaces útiles
-- 🎬 *Longplay de la versión Arcade (1980):* [Crazy Climber Arcade Longplay (1980)](https://www.youtube.com/watch?v=FjC2DqV870Q)
+- 🎬 *Longplay de la versión Arcade (1980):* [Crazy Climber Arcade Longplay (1980)](https://www.youtube.com/watch?v=YLOmdnFqn48)
 - 📘 *Ficha de Juego (Arcade Museum):* [Crazy Climber - Arcade Museum](https://www.arcade-museum.com/game_detail.php?game_id=7417)
 
 ---
