@@ -50,5 +50,5 @@ Versión original: **Arcade (Stern Electronics, 1981)**
 ---
 
 # 📎 Enlaces útiles
-- 🎬 *Gameplay de la versión Arcade (1981):* [Armored Car Arcade Gameplay (1981)](https://www.youtube.com/watch?v=Ejemplo_ArmoredCar)
+- 🎬 *Gameplay de la versión Arcade (1981):* [Armored Car Arcade Gameplay (1981)](https://www.youtube.com/watch?v=SyXI2s02Quc)
 - 📘 *Ficha de Juego (Arcade Museum):* [Armored Car - Arcade Museum](https://www.arcade-museum.com/game_detail.php?game_id=9042)
