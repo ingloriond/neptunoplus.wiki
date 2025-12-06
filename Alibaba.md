@@ -1,84 +1,84 @@
 <div align="center">
 
-# 💰🗡️ Ali Baba and 40 Thieves  
-### *El clásico arcade de laberintos de Sega (1982)* ![Flyer]({COLOQUE_URL_AQUÍ}/Flyer_o_Arte_Principal_Alibaba.png) 
- 
+# 💀👑 Ghouls 'n Ghosts  
+### *La secuela directa del clásico (1988)* ![Flyer](https://raw.githubusercontent.com/ingloriond/neptunoplus/main/imgs/ghouls_n_ghosts/flyer.png)
+
 ---
 
 ## 🎮 Gameplay
-![Gameplay]({COLOQUE_URL_AQUÍ}/Captura_de_Gameplay_Alibaba.png)
- 
-## 🏺 Personajes
-![Ali Baba]({COLOQUE_URL_AQUÍ}/Ali_Baba_Character.png)
- 
+![Gameplay](https://raw.githubusercontent.com/ingloriond/neptunoplus/main/imgs/ghouls_n_ghosts/gameplay.png)
+
+## 🛡️ Armadura Dorada
+![Armadura Dorada](https://raw.githubusercontent.com/ingloriond/neptunoplus/main/imgs/ghouls_n_ghosts/arthur_gold.png)
+
 ---
 
 </div>
 
 ## 📛 Badges Retro
-![Difficulty](https://img.shields.io/badge/Dificultad-Desafiante-yellow?style=for-the-badge)
-![Arcade](https://img.shields.io/badge/Arcade-1982-blue?style=for-the-badge)
-![Sega](https://img.shields.io/badge/SEGA-Cl%C3%A1sico-purple?style=for-the-badge)
+![Difficulty](https://img.shields.io/badge/Dificultad-BRUTAL-red?style=for-the-badge)
+![Arcade](https://img.shields.io/badge/Arcade-1988-blue?style=for-the-badge)
+![Capcom](https://img.shields.io/badge/CP%20System-Pionero-purple?style=for-the-badge)
 
 ---
 
 # 📝 Sinopsis  
-En *Ali Baba and 40 Thieves*, los jugadores asumen el papel del legendario héroe árabe, **Ali Baba**. Su objetivo principal es defender sus valiosas pertenencias y riquezas del ataque de los cuarenta ladrones que intentan robar su dinero. La acción se desarrolla en un entorno de laberinto, donde la estrategia y el tiempo son claves para sobrevivir.
+Tres años después de los eventos de *Ghosts 'n Goblins*, el malvado **Lucifer** (Samael en algunas versiones) y sus demonios regresan, raptando nuevamente a la princesa **Prin-Prin** y sembrando el caos en el reino. El valiente caballero **Sir Arthur** debe viajar de nuevo a **Makaimura** (el Reino de los Demonios) para enfrentarse a horrores aún mayores y rescatar a la princesa.
 
 ---
 
 # 🎮 Jugabilidad  
 ### Mecánicas principales:
-- **Juego de Laberinto:** Similar a *Pac-Man* o *Dig Dug*, el juego se desarrolla en una pantalla fija con túneles y rutas.
-- **Defensa:** Ali Baba debe moverse por el laberinto evitando y enfrentando a los **40 ladrones** que se mueven por el mapa.
-- **Recolección:** El jugador debe recoger elementos o dinero dispersos, a menudo representados como monedas o sacos de oro, mientras elimina a los enemigos.
-- **Arma Única:** Ali Baba está armado con un puñal o cuchillo, que utiliza para matar a los ladrones al encontrarse con ellos. El reto radica en planificar la ruta de ataque y escape.
-- **Niveles Progresivos:** Cada nivel (o *loop*) aumenta la dificultad, haciendo que los ladrones sean más rápidos e inteligentes.
+- **Disparo Multi-direccional:** Arthur ahora puede disparar hacia **arriba** y **abajo** mientras salta, un cambio crucial respecto al juego anterior.
+- **Armadura Dorada y Magia:** Al obtener el cofre correcto con su armadura de hierro, Arthur puede conseguir una **Armadura Dorada**. Esta le permite cargar su ataque para desatar poderosos **hechizos de magia**, únicos para cada arma.
+- **Transformaciones Cómicas:** Los cofres ocultos pueden contener la Armadura Dorada o, de manera traicionera, transformar a Arthur en un indefenso **anciano** o un **pato**.
+- **Segunda Vuelta Requerida:** Para enfrentarte al jefe final verdadero (**Lucifer**), debes completar el juego dos veces, siendo la segunda vuelta notablemente más difícil.
 
 ---
 
 # 🕹️ Plataformas  
-Versión original: **Arcade (Sega, 1982)** También notable en:
+Versión original: **Arcade (Capcom, CP System, 1988)** También notable en:
 
 | Plataforma | Año | Notas |
 |-----------|-----|-------|
-| MSX | 1983 | Una de las primeras adaptaciones a sistemas domésticos. |
-| Vector-06C | (Desconocido) | Un port basado en la versión de MSX. |
-| ZX Spectrum | 1985 | Publicado como clon en Europa. |
+| Sega Genesis / Mega Drive | 1989 | Port aclamado y muy popular, programado por Yuji Naka. |
+| Commodore 64 | 1989 | Conocido por el sobresaliente trabajo de música de Tim Follin. |
+| Amiga / Atari ST | 1989 | Buenas conversiones para la época. |
+| PC Engine SuperGrafx | 1990 | Una de las versiones más fieles a nivel gráfico al arcade. |
+| Master System | 1991 | Versión con limitaciones gráficas pero sólida jugabilidad. |
 
 ---
 
 # 🏆 Legado  
-- **Pionero Temático:** Fue uno de los primeros juegos de arcade en utilizar de manera clara el famoso cuento de *Las mil y una noches* como base, inyectando un ambiente exótico y cultural.
-- **Fórmula de Laberinto:** Contribuyó a popularizar la fórmula de los juegos de laberintos en una era dominada por títulos como *Pac-Man*, aunque ofreciendo un enfoque más directo en la acción y el ataque.
-- **Juego Perdido:** Aunque no es tan recordado como otros éxitos de Sega de la época, sigue siendo un título buscado por coleccionistas de juegos de arcade de principios de los 80.
+- **Pilar del Género:** Es considerado uno de los mejores juegos de plataformas de la época dorada de las arcades.
+- **Definió la Dificultad Justa:** Fue percibido como extremadamente difícil, pero más **justo** y con mejores *checkpoints* que su predecesor.
+- **Precursor de *Super Ghouls 'n Ghosts***: Fue el puente directo hacia la entrada triunfal de la saga en la era de los 16 bits.
 
 ---
 
 # 📚 Curiosidades  
-- **Diferentes Juegos:** Hay varios juegos con el título "Ali Baba" de la época, incluyendo una aventura gráfica de 1981 para Atari, pero el arcade de Sega de 1982 es el que encaja con la estructura de acción pura.
-- **Port Soviético:** La versión para la computadora soviética Vector-06C, aunque poco conocida, demuestra la popularidad y el alcance global que tenían incluso los arcades menos populares.
-- **Lanzamiento Global:** El juego fue lanzado por Sega en Estados Unidos, pero se distribuyó también en Japón y Europa con gran éxito.
+- **Título Japonés:** El título original, *Dai Makaimura* (大魔界村), se traduce literalmente como "Gran Pueblo del Reino de los Demonios".
+- **Diseñador Famoso:** El port de Mega Drive/Genesis fue programado por **Yuji Naka**, co-creador de **Sonic the Hedgehog**.
 
 ---
 
-# 🎥 Enlaces y Clips
+# 🎥 GIFs (Opcionales)
 
-**Longplay Arcade** [Ali Baba and 40 Thieves (Sega, 1982) - Arcade Longplay](https://www.youtube.com/watch?v=yYyT1z2A87o)
+**Magic Attack** ![GIF](https://raw.githubusercontent.com/ingloriond/neptunoplus/main/imgs/ghouls_n_ghosts/magic_attack.gif)
 
-**Gameplay Clásico** ![GIF Gameplay]({COLOQUE_URL_AQUÍ}/GIF_Gameplay_Alibaba_Corriendo.gif)
- 
+**La Transformación** ![GIF](https://raw.githubusercontent.com/ingloriond/neptunoplus/main/imgs/ghouls_n_ghosts/old_man.gif)
+
 ---
 
 # 📎 Enlaces útiles  
-- 🎬 *Longplay de la versión Arcade:* `https://www.youtube.com/watch?v=yYyT1z2A87o`
-- 📘 *Historia y Detalles del Juego (Wikipedia):* `https://en.wikipedia.org/wiki/Ali_Baba_and_40_Thieves_(video_game)`
+- 🎬 *Longplay de la versión Arcade:* https://www.youtube.com/watch?v=odPJN_lZJgY  
+- 📘 *Historia y Guía Completa:* https://es.wikipedia.org/wiki/Ghouls_%27n_Ghosts  
 
 ---
 
 <div align="center">
 
-## 🧞 Gracias por visitar el README  
-### *“Open Sesame!”* (¡Ábrete Sésamo!)
+## 👑 Gracias por visitar el README  
+### *“Go to the next stage and wait for the enemy.”*
 
 </div>
