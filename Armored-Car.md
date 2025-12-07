@@ -1,8 +1,12 @@
 <div align="center">
 
 # 🛡️🚗 Armored Car
-### *El shooter de desplazamiento vertical con un coche blindado (Stern, 1981)* ![Flyer](https://raw.githubusercontent.com/ingloriond/neptunoplus/main/imgs/armored_car/flyer.png) | ![Flyer](https://raw.githubusercontent.com/ingloriond/neptunoplus/main/imgs/armored_car/flyer2.png)
+<div align="center">
 
+### *El shooter de desplazamiento vertical con un coche blindado (Stern, 1981)* 
+![Flyer](https://raw.githubusercontent.com/ingloriond/neptunoplus/main/imgs/armored_car/flyer.png) | ![Flyer](https://raw.githubusercontent.com/ingloriond/neptunoplus/main/imgs/armored_car/flyer2.png)
+
+</div>
 ---
 
 ## 🎮 Gameplay
