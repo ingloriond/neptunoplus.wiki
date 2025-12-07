@@ -17,8 +17,11 @@
 
 ## 📛 Badges Retro
 ![Genre](https://img.shields.io/badge/G%C3%A9nero-Laberinto%20%7C%20Acci%C3%B3n%20%7C%20Recolecci%C3%B3n-red?style=for-the-badge)
+
 ![Arcade](https://img.shields.io/badge/Arcade-1981-blue?style=for-the-badge)
+
 ![Konami%20/%20Stern](https://img.shields.io/badge/Desarrollador-Konami%20%2F%20Stern-purple?style=for-the-badge)
+
 ![Mec%C3%A1nica](https://img.shields.io/badge/Mec%C3%A1nica-Pintar%20Bordes%20y%20Saltar-yellow?style=for-the-badge)
 
 ---
