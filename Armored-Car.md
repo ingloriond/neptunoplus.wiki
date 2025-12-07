@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🛡️🚗 Armored Car
-### *El shooter de desplazamiento vertical con un coche blindado (Stern, 1981)* ![Flyer](https://raw.githubusercontent.com/ingloriond/neptunoplus/main/imgs/armored_car/flyer.png)
+### *El shooter de desplazamiento vertical con un coche blindado (Stern, 1981)* ![Flyer](https://raw.githubusercontent.com/ingloriond/neptunoplus/main/imgs/armored_car/flyer.png) | ![Flyer](https://raw.githubusercontent.com/ingloriond/neptunoplus/main/imgs/armored_car/flyer2.png)
 
 ---
 
@@ -17,8 +17,11 @@
 
 ## 📛 Badges Retro
 ![Genre](https://img.shields.io/badge/G%C3%A9nero-Vertical%20Shooter%20%7C%20Veh%C3%ADculos%20%7C%20Acci%C3%B3n-red?style=for-the-badge)
+
 ![Arcade](https://img.shields.io/badge/Arcade-1981-blue?style=for-the-badge)
+
 ![Stern%20Electronics](https://img.shields.io/badge/Desarrollador-Stern%20Electronics-purple?style=for-the-badge)
+
 ![Mec%C3%A1nica](https://img.shields.io/badge/Mec%C3%A1nica-Destrucci%C3%B3n%20de%20Entorno-yellow?style=for-the-badge)
 
 ---
