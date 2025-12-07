@@ -53,5 +53,5 @@ Versión original: **Arcade (Capcom, 1985)**
 ---
 
 # 📎 Enlaces útiles
-- 🎬 *Gameplay de la versión Arcade (1985):* [Ghosts 'n Goblins Arcade Gameplay (1985)](https://www.youtube.com/watch?v=Ejemplo_GhostsNGoblins)
+- 🎬 *Gameplay de la versión Arcade (1985):* [Ghosts 'n Goblins Arcade Gameplay (1985)](https://www.youtube.com/watch?v=BkolDTH-MWU)
 - 📘 *Ficha de Juego (Arcade Museum):* [Ghosts 'n Goblins - Arcade Museum](https://www.arcade-museum.com/game_detail.php?game_id=9045)
