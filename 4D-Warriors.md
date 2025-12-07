@@ -9,7 +9,9 @@
 ![Gameplay](https://raw.githubusercontent.com/ingloriond/neptunoplus/main/imgs/4dwarriors/gameplay.png)
 
 ## 🗡️ El Guerrero
-![El Guerrero](https://raw.githubusercontent.com/ingloriond/neptunoplus/main/imgs/4dwarriors/warrior_sprite.png)
+<div align="center">
+  <img src="https://raw.githubusercontent.com/ingloriond/neptunoplus/main/imgs/4dwarriors/warrior_sprite.png" width="50%" style="margin: 0 auto; display: block;">
+</div>
 
 ---
 
