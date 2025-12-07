@@ -16,13 +16,13 @@
 </div>
 
 ## 📛 Badges Retro
-![Genre](https://img.shields.io/badge/G%C3%A9nero-Beat%20%27em%20Up%20%7C%20Acci%C3%B3n%20%7C%20Sci%2DFi-red?style=for-the-badge)
+![Genre](https://img.shields.io/badge/G%C3%A9nero-Beat%20%27em%20Up%2C%20Acci%C3%B3n%2C%20Sci--Fi-red?style=for-the-badge)
 
 ![Arcade](https://img.shields.io/badge/Arcade-1985-blue?style=for-the-badge)
 
-![Desarrollador](https://img.shields.io/badge/Desarrollador-Coreland%20%2F%20Sega-purple?style=for-the-badge)
+![Desarrollador](https://img.shields.io/badge/Desarrollador-Coreland%2CSega-purple?style=for-the-badge)
 
-![Innovaci%C3%B3n](https://img.shields.io/badge/Innovaci%C3%B3n-Escala%20Pseudo%2D3D-yellow?style=for-the-badge)
+![Innovaci%C3%B3n](https://img.shields.io/badge/Innovaci%C3%B3n-Escala%20Pseudo--3D-yellow?style=for-the-badge)
 
 ---
 
