@@ -1,15 +1,19 @@
 <div align="center">
 
 # 🐒🟩 Amidar
-### *El juego de laberinto y persecución con el mono (Konami / Stern, 1981)* ![Flyer](https://raw.githubusercontent.com/ingloriond/neptunoplus/main/imgs/amida/flyer.png)
+### *El juego de laberinto y persecución con el mono (Konami / Stern, 1981)*
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/ingloriond/neptunoplus/main/imgs/amida/Flyer.png" style="margin: 0 auto; display: block;">
+</div>
 
 ---
 
 ## 🎮 Gameplay
-![Gameplay](https://raw.githubusercontent.com/ingloriond/neptunoplus/main/imgs/amida/gameplay.png)
+![Gameplay](https://raw.githubusercontent.com/ingloriond/neptunoplus/main/imgs/amida/Gameplay.png)
 
 ## 🎨 El Mono
-![El Mono](./imgs/amida/Amidar_sprite.png)
+![El Mono](https://raw.githubusercontent.com/ingloriond/neptunoplus/main/imgs/amida/Amidar_sprite.png)
 
 
 ---
