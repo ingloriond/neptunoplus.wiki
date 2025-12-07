@@ -1,7 +1,9 @@
 <div align="center">
 
 # 👻⚔️ Ghouls'n Ghosts
-### *La épica secuela de plataformas y acción de terror de Capcom (1988)* ![Flyer](https://raw.githubusercontent.com/ingloriond/neptunoplus/main/imgs/ghouls_n_ghosts/Flyer.png)
+### *La épica secuela de plataformas y acción de terror de Capcom (1988)* 
+
+![Flyer](https://raw.githubusercontent.com/ingloriond/neptunoplus/main/imgs/ghouls_n_ghosts/Flyer.png)
 
 
 ---
