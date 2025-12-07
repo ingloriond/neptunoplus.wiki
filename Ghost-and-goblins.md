@@ -40,6 +40,61 @@ Un desafío de plataformas que requiere precisión, paciencia y memorización de
 - **Movimiento Limitado:** Arthur no puede cambiar de dirección mientras salta, lo que exige una colocación precisa para navegar por los niveles llenos de zombis, demonios y esqueletos voladores.
 - **El Bucle de Dificultad:** Para alcanzar el verdadero final del juego y rescatar a la princesa, el jugador debe completar el juego dos veces seguidas con dificultad incrementada.
 
+### ⚔️ Armas disponibles
+
+| Arma | Alcance | Velocidad | Descripción |
+|------|---------|-----------|-------------|
+| Lanza | Media | Media | Arma inicial, equilibrada |
+| Cuchillo | Largo | Alta | La mejor arma, rápida y precisa |
+| Antorcha | Corta | Baja | Trayectoria parabólica |
+| Hacha | Media | Media | Arco amplio, más potencia |
+| Escudo/Cruz | Corto | Alta | Débil pero bloquea proyectiles |
+| Arma especial (Necromancia) | N/A | Baja | Necesaria para acceder al verdadero final |
+
+---
+
+## 👹 Enemigos y Jefes  
+
+### Enemigos comunes destacados  
+- Zombies (atenúan lentos, emergen del suelo) :contentReference[oaicite:8]{index=8}  
+- Gárgolas / demonios voladores / criaturas fantasmas :contentReference[oaicite:9]{index=9}  
+
+### Jefes del juego  
+
+| Jefe | Nivel | Ataques | Estrategia |
+|------|--------|----------|-------------|
+| Unicorn | Nivel 1 | Embestidas rápidas | Saltar y atacar por la espalda |
+| Giant Cyclops | Nivel 2 | Proyectiles y cargas | Mantener distancia y atacar en diagonal |
+| Dragon | Nivel 3 | Llamas continuas | Moverse en altura variable |
+| Satan / Demon menor | Nivel 4 | Magia guiada | Aprovechar ventanas cortas de ataque |
+| Astaroth (Final) | Nivel 5 | Bolas de energía potentes | Necesaria arma especial para derrotarlo |
+
+*(Advertencia: los nombres pueden variar según traducción o versión.)*
+
+---
+
+## 🏞️ Niveles  
+
+### 🪦 Nivel 1 – Cementerio  
+Zombis, manos esqueléticas y demonios emergentes desde la tierra.  
+
+### 🌲 Nivel 2 – Bosque embrujado  
+Mayor densidad de enemigos, plataformas estrechas, criaturas voladoras.  
+
+### 🏰 Nivel 3 – Murallas del castillo  
+Secciones verticales, enemigos blindados, dragones guardianes.  
+
+### 🔥 Nivel 4 – Infierno / Castillo demoníaco  
+Lava, demonios, trampas, dificultad elevada.  
+
+### 👹 Nivel 5 – Fortaleza de Astaroth  
+Zona final, con jefe final. Tras vencerlo debes repetir todo en modo más difícil para obtener el final verdadero. :contentReference[oaicite:10]{index=10}  
+
+---
+
+## 🎧 Música y Sonido  
+La banda sonora, compuesta por **Ayako Mori**, mezcla melodías heroicas con tonos oscuros. El tema inicial es uno de los más reconocibles del arcade ochentero. :contentReference[oaicite:11]{index=11}
+
 ---
 
 # 🕹️ Plataformas
@@ -51,7 +106,10 @@ Versión original: **Arcade (Capcom, 1985)**
 - **Cultura Pop:** Es uno de los juegos más influyentes de la era de los arcades y consolas, estableciendo un estándar de dificultad y dando origen a secuelas icónicas como *Ghouls 'n Ghosts* y *Super Ghouls 'n Ghosts*.
 
 ---
+## 📎 Enlaces útiles / 🎥 Walkthroughs  
 
-# 📎 Enlaces útiles
 - 🎬 *Gameplay de la versión Arcade (1985):* [Ghosts 'n Goblins Arcade Gameplay (1985)](https://www.youtube.com/watch?v=BkolDTH-MWU)
+- 🎬[Ghost and Goblins – Arcade Gameplay en español](https://www.youtube.com/watch?v=bFMbugf14ys) 
+- 🎬[Ghosts ’n Goblins – Arcade 1CC / Partida completa (2023)](https://www.youtube.com/watch?v=_BI2nh_NWTc) 
 - 📘 *Ficha de Juego (Arcade Museum):* [Ghosts 'n Goblins - Arcade Museum](https://www.arcade-museum.com/game_detail.php?game_id=9045)
+---
