@@ -20,7 +20,7 @@
 
 ![Arcade](https://img.shields.io/badge/Arcade-1985-blue?style=for-the-badge)
 
-![Capcom](https://img.shields.io/badge/Desarrollador-Capcom-purple?style=for-for-the-badge)
+![Capcom](https://img.shields.io/badge/Desarrollador-Capcom-purple?style=for-the-badge)
 
 ![Dificultad](https://img.shields.io/badge/Dificultad-%C2%A1Notoriamente%20Dif%C3%ADcil!-red?style=for-the-badge)
 
