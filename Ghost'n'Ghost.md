@@ -109,7 +109,8 @@ Versión original: **Arcade (Capcom, 1988)**
 
 ## 📎 Enlaces útiles / 🎥 Walkthroughs  
 
-- 🎬 *Gameplay Arcade completo (1988):* [Ghouls'n Ghosts Arcade Gameplay](https://www.youtube.com/watch?v=jhtff1GJXUM)  
-- 🎬 *Longplay Mega Drive / Genesis:* [Ghouls'n Ghosts Mega Drive Longplay](https://www.youtube.com/watch?v=3HwEcxpOzt0)  
-- 🎬 *Comparativa de versiones:* [Ghouls'n Ghosts vs Ghosts 'n Goblins](https://www.youtube.com/watch?v=4Gd2j2dQG2Y)  
-- 📘 *Ficha de Juego (Arcade Museum):* [Ghouls'n Ghosts - Arcade Museum](https://www.arcade-museum.com/game_detail.php?game_id=9050)
+- 🎬 [Ghouls 'n Ghosts – Arcade | Full Game (Upscaled 4K)](https://www.youtube.com/watch?v=y8P85qKXpm8)  
+- 🎬 [Ghouls 'n Ghosts – Arcade Complete Playthrough #108](https://www.youtube.com/watch?v=i92z0RnZe2w)  
+- 🎬 [Ghouls 'n Ghosts – Arcade Longplay (1CC)](https://www.youtube.com/watch?v=EXYjKUJl1Ys)  
+- 🎬 [Ghouls 'n Ghosts – Arcade Longplay (2nd Round)](https://www.youtube.com/watch?v=JIL8Yy36MnU)  
+
