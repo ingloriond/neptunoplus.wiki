@@ -10,6 +10,7 @@
 
 ## 🎨 El Mono
 ![El Mono](https://raw.githubusercontent.com/ingloriond/neptunoplus/main/imgs/amida/amidar_sprite.png)
+https://github.com/ingloriond/neptunoplus/blob/e2345919378679ca03c526ff219b688cc3dc2c01/imgs/amida/Amidar_sprite.png
 
 ---
 
