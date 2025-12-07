@@ -17,8 +17,11 @@
 
 ## 📛 Badges Retro
 ![Genre](https://img.shields.io/badge/G%C3%A9nero-Plataformas%20%7C%20Run%20%27n%27%20Gun%20%7C%20Acci%C3%B3n-red?style=for-the-badge)
+
 ![Arcade](https://img.shields.io/badge/Arcade-1985-blue?style=for-the-badge)
+
 ![Capcom](https://img.shields.io/badge/Desarrollador-Capcom-purple?style=for-for-the-badge)
+
 ![Dificultad](https://img.shields.io/badge/Dificultad-%C2%A1Notoriamente%20Dif%C3%ADcil!-red?style=for-the-badge)
 
 ---
